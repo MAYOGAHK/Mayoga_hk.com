@@ -743,3 +743,97 @@ a.stat-link:hover { border-color: var(--gold); box-shadow: 0 6px 16px rgba(58,53
   .news-body h1 { font-size: 2rem; }
   .news-gallery.pair { grid-template-columns: 1fr 1fr; }
 }
+
+/* v3.13: Lead Trainer photo, landscape news cover & RYT 200 choosing guide highlights */
+.lead-trainer-photo {
+  margin: 0 0 1rem;
+  border-radius: 0.9rem;
+  overflow: hidden;
+  background: var(--cream);
+  aspect-ratio: 1 / 1;
+}
+.lead-trainer-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 55%;
+  display: block;
+}
+.news-card .news-photo.is-landscape {
+  background: #FCF9F2;
+}
+.news-card .news-photo.is-landscape img {
+  object-fit: contain;
+  object-position: center;
+}
+.news-detail .news-photo.is-landscape {
+  aspect-ratio: 4 / 3;
+  background: #FCF9F2;
+}
+.news-detail .news-photo.is-landscape img {
+  object-fit: cover;
+  object-position: center;
+}
+.news-body .guide-heading {
+  font-size: 1.08rem;
+  font-weight: 600;
+  color: var(--ink);
+  margin: 1.35rem 0 0.45rem;
+  line-height: 1.5;
+}
+.mayoga-highlight {
+  background: #FCF9F2;
+  border-left: 3px solid #C4A47C;
+  border-radius: 0 0.65rem 0.65rem 0;
+  padding: 0.72rem 0.95rem;
+  margin: 0.45rem 0 1.15rem;
+  color: var(--ink-soft);
+  font-size: 0.94rem;
+  line-height: 1.7;
+}
+.mayoga-highlight-tag {
+  display: inline-block;
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: #8C6D46;
+  background: rgba(196, 164, 124, 0.18);
+  border: 1px solid rgba(196, 164, 124, 0.45);
+  border-radius: 999px;
+  padding: 0.08rem 0.55rem;
+  margin-right: 0.4rem;
+  vertical-align: 1px;
+}
+.news-gallery.grid-3 {
+  grid-template-columns: 1fr;
+}
+@media (min-width: 600px) {
+  .news-gallery.grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (min-width: 900px) {
+  .news-gallery.grid-3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.arch.has-photo {
+  aspect-ratio: 2 / 3;
+  max-width: 21rem;
+}
+.arch-photo {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 999px 999px 0.8rem 0.8rem;
+  overflow: hidden;
+  background: var(--cream-light);
+}
+.arch-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
