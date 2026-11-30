@@ -106,13 +106,13 @@
     </div>
   </section>
   <style>
-  .wstrip{--gap:12px;--per:1.25;padding:clamp(20px,3vw,36px) 0;overflow:hidden}
-  @media(min-width:640px){.wstrip{--per:2.2;--gap:16px}}
-  @media(min-width:1024px){.wstrip{--per:3.2;--gap:20px}}
+  .wstrip{--gap:12px;--per:1.7;padding:clamp(20px,3vw,36px) 0;overflow:hidden}
+  @media(min-width:640px){.wstrip{--per:2.8;--gap:16px}}
+  @media(min-width:1024px){.wstrip{--per:4.3;--gap:18px}}
   .wstrip-track{display:flex;gap:var(--gap);overflow-x:auto;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding:4px max(4vw,16px) 10px;cursor:grab}
   .wstrip-track::-webkit-scrollbar{display:none}
   .wstrip-track:focus-visible{outline:2px solid var(--gold-deep, #B38E5D);outline-offset:4px;border-radius:18px}
-  .wstrip-item{flex:0 0 calc((100% - var(--gap) * (var(--per) - 1)) / var(--per));aspect-ratio:3/2;border-radius:16px;overflow:hidden;background:#e9ddd0;box-shadow:0 6px 18px rgba(49,39,38,.14);display:block}
+  .wstrip-item{flex:0 0 calc((100% - var(--gap) * (var(--per) - 1)) / var(--per));aspect-ratio:3/2;border-radius:14px;overflow:hidden;background:#e9ddd0;box-shadow:0 6px 18px rgba(49,39,38,.14);display:block}
   .wstrip-item img{width:100%;height:100%;object-fit:cover;display:block;-webkit-user-drag:none;user-select:none;pointer-events:none}
   a.wstrip-item{transition:transform .25s}
   a.wstrip-item:hover{transform:translateY(-3px)}
