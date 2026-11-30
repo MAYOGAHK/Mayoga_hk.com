@@ -857,3 +857,11 @@ a.stat-link:hover { border-color: var(--gold); box-shadow: 0 6px 16px rgba(58,53
 .faq-item[open] summary::after { content: "−"; }
 .faq-answer { padding: 0 0 1.1rem; color: var(--ink-soft); }
 .faq-answer p { margin: 0; }
+
+/* v3.14: article comparison table */
+.news-detail > * { min-width: 0; }
+.table-scroll { overflow-x: auto; margin: 0.45rem 0 1.15rem; }
+.compare-table { width: 100%; border-collapse: collapse; font-size: 0.92rem; line-height: 1.6; }
+.compare-table th, .compare-table td { border-bottom: 1px solid var(--cream-line); padding: 0.55rem 0.65rem; text-align: left; vertical-align: top; }
+.compare-table th { background: var(--cream); color: var(--ink); font-weight: 600; }
+.compare-table td:first-child { font-weight: 600; white-space: nowrap; }
