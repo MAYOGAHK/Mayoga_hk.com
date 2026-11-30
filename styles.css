@@ -844,3 +844,16 @@ a.stat-link:hover { border-color: var(--gold); box-shadow: 0 6px 16px rgba(58,53
 
 /* Contact page: Google map */
 .contact-map { display: block; width: 100%; min-height: 20rem; height: 100%; border: 0; border-radius: 1.1rem; background: #F5EFE4; }
+
+/* ===== 常見問題頁 ===== */
+.faq-wrap { max-width: 48rem; }
+.faq-group { font-size: 1.3rem; margin: 2rem 0 0.9rem; font-weight: 600; }
+.faq-group:first-child { margin-top: 0; }
+.faq-list { display: grid; gap: 0.7rem; }
+.faq-item { background: #fff; border: 1px solid var(--cream-line); border-radius: 1rem; padding: 0 1.3rem; }
+.faq-item summary { cursor: pointer; list-style: none; padding: 1.05rem 1.8rem 1.05rem 0; font-weight: 500; position: relative; }
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after { content: "+"; position: absolute; right: 0; top: 50%; transform: translateY(-50%); font-size: 1.3rem; color: var(--gold-dim); }
+.faq-item[open] summary::after { content: "−"; }
+.faq-answer { padding: 0 0 1.1rem; color: var(--ink-soft); }
+.faq-answer p { margin: 0; }
