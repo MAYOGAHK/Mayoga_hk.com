@@ -841,3 +841,6 @@ a.stat-link:hover { border-color: var(--gold); box-shadow: 0 6px 16px rgba(58,53
   object-position: center;
   display: block;
 }
+
+/* Contact page: Google map */
+.contact-map { display: block; width: 100%; min-height: 20rem; height: 100%; border: 0; border-radius: 1.1rem; background: #F5EFE4; }
