@@ -1,0 +1,15 @@
+# 舊網站（佐敦分店年代）嘅網址，轉去新網站對應頁面，等 Google 更新搜尋結果同下面嘅連結
+/time_table          /schedule.html   301
+/time_table/*        /schedule.html   301
+/data/time_table     /schedule.html   301
+/data/time_table/*   /schedule.html   301
+/blog                /news.html       301
+/blog/*              /news.html       301
+/video               /news.html       301
+/video/*             /news.html       301
+/register            /                301
+/checkout            /                301
+/checkout/*          /                301
+
+# 其他已經唔存在嘅舊網址（例如舊「課程」、「導師簡介」、「周邊產品」頁）一律轉去首頁
+/*                   /                301
