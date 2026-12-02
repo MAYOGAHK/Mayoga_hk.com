@@ -865,3 +865,131 @@ a.stat-link:hover { border-color: var(--gold); box-shadow: 0 6px 16px rgba(58,53
 .compare-table th, .compare-table td { border-bottom: 1px solid var(--cream-line); padding: 0.55rem 0.65rem; text-align: left; vertical-align: top; }
 .compare-table th { background: var(--cream); color: var(--ink); font-weight: 600; }
 .compare-table td:first-child { font-weight: 600; white-space: nowrap; }
+
+/* ===== 企業瑜伽頁 Corporate Yoga ===== */
+.en { color: #8A7D6B; font-size: 0.9rem; line-height: 1.65; }
+.corp-hero { position: relative; background: var(--cream-light); }
+.corp-hero-photo { margin: 0; height: 15rem; overflow: hidden; background: var(--cream); }
+.corp-hero-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 52%; }
+.corp-hero-inner { position: relative; }
+.corp-hero-text {
+  background: #fff;
+  border: 1px solid var(--cream-line);
+  border-radius: 1.2rem;
+  padding: 1.6rem 1.35rem 1.5rem;
+  margin: -2.5rem 0 0;
+  position: relative;
+  box-shadow: 0 10px 30px rgba(58,53,48,0.07);
+}
+.corp-hero-text h1 { font-size: 1.6rem; margin-bottom: 0.3rem; }
+.corp-en-title { margin: 0 0 1rem; color: var(--gold-dim); font-family: "Cormorant Garamond", serif; font-size: 1.15rem; font-weight: 600; letter-spacing: 0.02em; line-height: 1.4; }
+.corp-hero-text .lead { margin-bottom: 0.6rem; }
+.corp-hero-text .en { margin: 0 0 1.3rem; }
+.btn-corp {
+  display: inline-flex; flex-direction: column; align-items: center; justify-content: center;
+  min-height: 3.4rem;
+  padding: 0.7rem 1.8rem;
+  border-radius: 999px;
+  background: var(--ink);
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.02rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  line-height: 1.3;
+  transition: background .2s, transform .15s;
+}
+.btn-corp small { font-size: 0.72rem; font-weight: 400; letter-spacing: 0.08em; opacity: 0.85; }
+.btn-corp:hover { background: var(--gold-deep); transform: translateY(-1px); }
+.corp-cta .btn-corp { width: 100%; }
+
+.corp-prose { max-width: 42rem; }
+.corp-prose p { margin: 0 0 1rem; color: var(--ink-soft); }
+.corp-prose p.en { color: #8A7D6B; }
+.corp-prose p:nth-child(2) { margin-bottom: 1.6rem; }
+
+.corp-cards { display: grid; gap: 1rem; }
+.corp-card { justify-content: flex-start; }
+.corp-card h3 { margin: 0.4rem 0 0.1rem; font-size: 1.25rem; }
+.corp-card .corp-card-en-title { margin: 0 0 0.9rem; color: var(--gold-deep); font-size: 0.85rem; letter-spacing: 0.04em; }
+.corp-card p { margin-bottom: 0.6rem; }
+.corp-card p.en { color: #8A7D6B; font-size: 0.85rem; margin: 0; }
+.corp-num {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 2.4rem; height: 2.4rem; border-radius: 50%;
+  border: 1px solid var(--gold); color: var(--gold-deep);
+  font-family: "Cormorant Garamond", serif; font-size: 1.05rem; font-weight: 600;
+}
+
+.corp-why { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.4rem; }
+.corp-why li { display: flex; gap: 1rem; align-items: flex-start; }
+.corp-icon {
+  flex: 0 0 3.2rem; width: 3.2rem; height: 3.2rem; border-radius: 50%;
+  background: var(--cream-light); border: 1px solid var(--gold); color: var(--gold-deep);
+  display: inline-flex; align-items: center; justify-content: center;
+}
+.corp-icon svg { width: 1.6rem; height: 1.6rem; }
+.corp-why h3 { margin: 0.1rem 0 0.25rem; font-size: 1.08rem; font-weight: 600; }
+.corp-why p { margin: 0 0 0.25rem; color: var(--ink-soft); font-size: 0.95rem; }
+.corp-why p.en { font-size: 0.85rem; color: #8A7D6B; }
+
+.corp-steps { list-style: none; margin: 0; padding: 0; position: relative; display: grid; gap: 1.6rem; }
+.corp-steps::before { content: ""; position: absolute; left: 1.35rem; top: 1.4rem; bottom: 1.4rem; width: 1px; background: var(--gold); opacity: 0.6; }
+.corp-steps li { display: flex; gap: 1.1rem; align-items: flex-start; position: relative; }
+.corp-step-dot {
+  flex: 0 0 2.7rem; width: 2.7rem; height: 2.7rem; border-radius: 50%;
+  background: var(--ink); color: #fff; position: relative; z-index: 1;
+  display: inline-flex; align-items: center; justify-content: center;
+  font-family: "Cormorant Garamond", serif; font-size: 1.2rem; font-weight: 600;
+  box-shadow: 0 0 0 5px var(--cream);
+}
+.corp-steps h3 { margin: 0.35rem 0 0.25rem; font-size: 1.1rem; font-weight: 600; }
+.corp-steps p { margin: 0 0 0.2rem; color: var(--ink-soft); font-size: 0.95rem; }
+.corp-steps p.en { font-size: 0.85rem; color: #8A7D6B; }
+
+.faq-item summary .en { display: block; font-weight: 400; font-size: 0.84rem; margin-top: 0.15rem; }
+.faq-answer p + p { margin-top: 0.5rem; }
+
+.corp-contact { background: linear-gradient(180deg, var(--cream-light), var(--cream)); }
+.corp-contact-card {
+  max-width: 44rem; margin: 0 auto; text-align: center;
+  background: #fff; border: 1px solid var(--cream-line); border-radius: 1.4rem;
+  padding: 2.2rem 1.35rem;
+  box-shadow: 0 10px 30px rgba(58,53,48,0.05);
+}
+.corp-contact-logo { width: 56px; height: 56px; object-fit: contain; margin: 0 auto 0.8rem; }
+.corp-contact-card h2 { font-size: 1.32rem; margin: 0 0 0.3rem; font-weight: 600; line-height: 1.4; }
+.corp-contact-en { margin: 0 0 1.5rem; }
+.corp-contact-info { list-style: none; margin: 0 0 1.6rem; padding: 0; display: grid; gap: 0.9rem; color: var(--ink); }
+.corp-contact-info span { display: block; font-size: 0.7rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold-dim); }
+.corp-contact-info small { display: block; color: #8A7D6B; font-size: 0.82rem; }
+.corp-contact-info a { color: var(--gold-deep); text-decoration: none; font-weight: 500; }
+.corp-contact-btns { display: grid; gap: 0.8rem; margin: 0; }
+.btn-corp-wa { flex-direction: row; flex-wrap: wrap; gap: 0 0.5rem; background: #25D366; }
+.btn-corp-wa small { flex-basis: 100%; }
+.btn-corp-wa svg { width: 1.3rem; height: 1.3rem; }
+.btn-corp-wa:hover { background: #1EBE5A; }
+.btn-corp-ghost { background: #fff; color: var(--ink); border: 1px solid var(--gold); }
+.btn-corp-ghost:hover { background: var(--cream-light); }
+
+@media (min-width: 768px) {
+  .corp-hero { background: linear-gradient(180deg, #fff 0%, var(--cream-light) 60%, var(--cream) 100%); }
+  .corp-hero-photo { position: absolute; top: 0; right: 0; bottom: 0; width: 48%; height: auto; }
+  .corp-hero-inner { display: flex; align-items: center; min-height: 34rem; padding-top: 3rem; padding-bottom: 3rem; }
+  .corp-hero-photo img { object-position: 50% 55%; }
+  .corp-hero-text { margin: 0; max-width: min(37rem, 56%); padding: 2.2rem 2.2rem 2rem; background: rgba(255,255,255,0.94); backdrop-filter: blur(6px); }
+  .corp-hero-text h1 { font-size: 2.05rem; }
+  .corp-cta .btn-corp { width: auto; }
+  .corp-cards { grid-template-columns: 1fr 1fr; gap: 1.3rem; }
+  .corp-card { padding: 2rem; }
+  .corp-why { grid-template-columns: 1fr 1fr; gap: 2rem 2.4rem; }
+  .corp-steps { grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
+  .corp-steps::before { left: 1.35rem; right: 0; top: 1.35rem; bottom: auto; width: auto; height: 1px; }
+  .corp-steps li { flex-direction: column; gap: 0.6rem; }
+  .corp-contact-card { padding: 3rem 2.5rem; }
+  .corp-contact-card h2 { font-size: 1.9rem; }
+  .corp-contact-btns { grid-template-columns: 1fr 1fr; }
+}
+@media (min-width: 1024px) {
+  .corp-why { grid-template-columns: repeat(3, 1fr); }
+}
