@@ -993,3 +993,46 @@ a.stat-link:hover { border-color: var(--gold); box-shadow: 0 6px 16px rgba(58,53
 @media (min-width: 1024px) {
   .corp-why { grid-template-columns: repeat(3, 1fr); }
 }
+
+/* ===== 體位教學 Pose Tutorials ===== */
+.pose-hero { background: linear-gradient(180deg, #fff 0%, var(--cream-light) 55%, var(--cream) 100%); padding: 3rem 0 2.6rem; text-align: center; }
+.pose-hero-inner { max-width: 44rem; }
+.pose-hero-logo { width: 60px; height: 60px; object-fit: contain; margin: 0 auto 1rem; }
+.pose-hero h1 { font-size: 1.9rem; margin: 0 0 0.3rem; }
+.pose-hero .lead { margin: 0 auto 0.6rem; }
+.pose-hero .en { margin: 0 auto 1.6rem; }
+.pose-hero-btns { display: grid; gap: 0.8rem; margin: 0; }
+#videos { scroll-margin-top: 5rem; }
+#videos .section-head p + p { margin-top: 0.5rem; }
+.pose-grid { display: grid; grid-template-columns: 1fr; gap: 1.6rem; max-width: 26rem; margin: 0 auto; }
+.pose-card { min-width: 0; }
+.pose-embed { position: relative; min-height: 34rem; border-radius: 1rem; overflow: hidden; background: var(--cream-light); border: 1px solid var(--cream-line); }
+.pose-embed .instagram-media { margin: 0 !important; min-width: 0 !important; width: 100% !important; max-width: 100% !important; border: 0 !important; border-radius: 0 !important; box-shadow: none !important; }
+.pose-embed.is-loading .instagram-media { position: absolute; inset: 0; opacity: 0; }
+.pose-embed iframe { display: block; }
+.pose-placeholder {
+  position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.9rem;
+  text-decoration: none; color: var(--gold-deep);
+  background: radial-gradient(circle at 50% 40%, #fff 0%, var(--cream-light) 55%, var(--cream) 100%);
+}
+.pose-num { position: absolute; top: 1rem; left: 1rem; font-family: "Cormorant Garamond", serif; font-size: 1.3rem; font-weight: 600; color: var(--gold-dim); }
+.pose-play { width: 4rem; height: 4rem; border-radius: 50%; border: 1px solid var(--gold); display: inline-flex; align-items: center; justify-content: center; background: #fff; }
+.pose-play svg { width: 1.6rem; height: 1.6rem; margin-left: 3px; }
+.pose-hint { font-size: 0.9rem; color: var(--ink-soft); text-align: center; }
+.pose-hint small { display: block; font-size: 0.75rem; color: #8A7D6B; letter-spacing: 0.06em; }
+.pose-caption { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; margin: 0.7rem 0.2rem 0; font-size: 0.88rem; color: var(--ink-soft); }
+.pose-caption span { font-weight: 500; color: var(--ink); }
+.pose-caption a { color: var(--gold-deep); text-decoration: none; font-size: 0.8rem; white-space: nowrap; }
+.pose-ig-icon { display: inline-flex; width: 3.2rem; height: 3.2rem; border-radius: 50%; border: 1px solid var(--gold); color: var(--gold-deep); align-items: center; justify-content: center; margin: 0 auto 0.9rem; }
+.pose-ig-icon svg { width: 1.6rem; height: 1.6rem; }
+.pose-cta-text { color: var(--ink-soft); margin: 0 auto 1.6rem; max-width: 32rem; }
+.pose-cta-text a { color: var(--gold-deep); font-weight: 500; text-decoration: none; }
+@media (min-width: 768px) {
+  .pose-hero { padding: 4.5rem 0 3.6rem; }
+  .pose-hero h1 { font-size: 2.4rem; }
+  .pose-hero-btns { display: flex; justify-content: center; gap: 1rem; }
+  .pose-grid { grid-template-columns: repeat(2, 1fr); max-width: 48rem; gap: 2rem 1.6rem; }
+}
+@media (min-width: 1024px) {
+  .pose-grid { grid-template-columns: repeat(3, 1fr); max-width: none; }
+}
