@@ -88,4 +88,8 @@
     <loc>https://mayogahk.com/corporate-yoga.html</loc>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://mayogahk.com/pose-tutorials.html</loc>
+    <priority>0.7</priority>
+  </url>
 </urlset>
