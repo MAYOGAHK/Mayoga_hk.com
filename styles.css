@@ -1068,3 +1068,5 @@ a.stat-link:hover { border-color: var(--gold); box-shadow: 0 6px 16px rgba(58,53
 .interest-chips { display: flex; flex-wrap: wrap; gap: .55rem; }
 .interest-chip { padding: .5rem 1rem; border-radius: 999px; background: #fff; border: 1px solid #25D366; color: #128C4A; font-size: .85rem; text-decoration: none; }
 .interest-chip:hover { background: #25D366; color: #fff; }
+.testi-more { color: var(--ink-soft); font-size: .88rem; }
+.testi-stars { color: #E5A93B; letter-spacing: .1em; margin-right: .3rem; }
