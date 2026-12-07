@@ -2,7 +2,7 @@
    填入下面兩個 ID 即生效；留空就乜都唔載入，網站照常運作。
    自動紀錄：按「預約／試堂」掣、按 WhatsApp、登記開班通知。 */
 (function () {
-  var GA4_ID = '';          // 例如 'G-AB12CD34EF'（GA4 > 管理 > 資料串流）
+  var GA4_ID = 'G-1LQFCP0XS9';        // 例如 'G-AB12CD34EF'（GA4 > 管理 > 資料串流）
   var META_PIXEL_ID = '';   // 例如 '123456789012345'（Meta 事件管理工具）
 
   if (GA4_ID) {
