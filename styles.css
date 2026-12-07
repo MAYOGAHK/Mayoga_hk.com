@@ -1047,12 +1047,14 @@ a.stat-link:hover { border-color: var(--gold); box-shadow: 0 6px 16px rgba(58,53
 .trial-banner-text { margin: 0; color: var(--ink-soft); font-size: .9rem; }
 
 .testimonials { background: #fff; }
-.testi-grid { display: grid; gap: 1rem; }
-@media (min-width: 820px) { .testi-grid { grid-template-columns: repeat(3, 1fr); } }
-.testi { margin: 0; padding: 1.5rem 1.4rem; border-radius: 1.1rem; background: var(--cream-light); border: 1px solid var(--cream-line); display: flex; flex-direction: column; justify-content: space-between; gap: 1rem; }
+.testi-grid { columns: 1; column-gap: 1rem; }
+@media (min-width: 640px) { .testi-grid { columns: 2; } }
+@media (min-width: 1024px) { .testi-grid { columns: 3; } }
+.testi { break-inside: avoid; margin: 0 0 1rem; padding: 1.5rem 1.4rem; border-radius: 1.1rem; background: var(--cream-light); border: 1px solid var(--cream-line); display: flex; flex-direction: column; justify-content: space-between; gap: 1rem; }
 .testi blockquote { margin: 0; color: var(--ink); font-size: .95rem; line-height: 1.8; }
 .testi blockquote::before { content: "“"; display: block; font-family: "Cormorant Garamond", serif; font-size: 2.6rem; line-height: .8; color: var(--gold); }
 .testi figcaption { display: flex; flex-direction: column; font-size: .8rem; color: #8A7D6B; }
+.testi figcaption span::before { content: "— "; }
 .testi figcaption b { color: var(--ink); font-size: .9rem; font-weight: 600; }
 .testi-more { margin: 1.3rem 0 0; }
 .testi-more .more { color: var(--gold-deep); font-size: .88rem; }
