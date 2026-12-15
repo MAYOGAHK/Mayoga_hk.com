@@ -1070,3 +1070,28 @@ a.stat-link:hover { border-color: var(--gold); box-shadow: 0 6px 16px rgba(58,53
 .interest-chip:hover { background: #25D366; color: #fff; }
 .testi-more { color: var(--ink-soft); font-size: .88rem; }
 .testi-stars { color: #E5A93B; letter-spacing: .1em; margin-right: .3rem; }
+
+/* ===== 長者瑜伽班 ===== */
+.senior-pill { margin-left: .4rem; }
+.senior-pill .trial-pill-tag { background: #6B8A55; }
+.senior { background: #fff; padding: 2.4rem 0; }
+.senior-card { display: grid; gap: 1.4rem; padding: 1.6rem 1.4rem; border-radius: 22px; background: linear-gradient(135deg, #F4F7EF, #E8F0DE); border: 1px solid #D3E0C4; margin: 0 0 1.4rem; scroll-margin-top: 90px; }
+.senior-card h2, .senior-card h3 { font-size: 1.45rem; margin: 0 0 .6rem; font-weight: 600; line-height: 1.35; }
+.senior-card .body { margin: 0 0 1rem; color: var(--ink-soft); font-size: .95rem; max-width: 38rem; }
+.senior-card .body strong { color: #3F5233; }
+.senior-slots { display: grid; gap: .5rem; max-width: 30rem; }
+.senior-slot { display: flex; justify-content: space-between; align-items: center; gap: .8rem; padding: .65rem .95rem; border-radius: 14px; background: rgba(255,255,255,.85); border: 1px solid #DCE6D2; color: var(--ink); text-decoration: none; font-size: .92rem; transition: transform .2s, box-shadow .2s; }
+.senior-slot:hover { transform: translateY(-1px); box-shadow: 0 6px 14px rgba(63,82,51,.12); }
+.senior-left { color: #B5532B; font-weight: 600; font-size: .85rem; white-space: nowrap; }
+.senior-slot.is-full .senior-left { color: #8A7D6B; font-weight: 500; }
+.senior-note { margin: .8rem 0 0; font-size: .8rem; color: #6B7A5E; line-height: 1.7; max-width: 38rem; }
+.senior-actions { display: flex; flex-direction: column; gap: .6rem; }
+.senior-wa { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; padding: .85rem 1.4rem; border-radius: 999px; background: #25D366; color: #fff; font-weight: 600; font-size: .95rem; text-decoration: none; box-shadow: 0 4px 12px rgba(37,211,102,.3); transition: transform .2s, box-shadow .2s; }
+.senior-wa:hover { transform: translateY(-1px); box-shadow: 0 6px 14px rgba(37,211,102,.36); }
+.senior-wa svg { width: 20px; height: 20px; }
+.senior-hint { margin: 0; font-size: .75rem; color: #8A7D6B; line-height: 1.6; max-width: 18rem; }
+@media (min-width: 860px) {
+  .senior-card { grid-template-columns: 1.45fr auto; padding: 2.2rem 2.4rem; gap: 2rem; align-items: center; }
+  .senior-card h2, .senior-card h3 { font-size: 1.7rem; }
+}
+@media (max-width: 520px) { .senior-pill { margin-left: 0; } }
