@@ -1113,7 +1113,3 @@ a.stat-link:hover { border-color: var(--gold); box-shadow: 0 6px 16px rgba(58,53
 .price-pay li { padding: .12rem 0; }
 .price-pay li::before { content: "✓ "; color: var(--gold-deep); font-weight: 700; }
 .price-pay-note { margin-top: .35rem !important; font-size: .85rem; }
-
-.start-now { margin: 1.4rem 0 0; padding: 1rem 1.2rem; border-radius: 1rem; background: #FFF6E5; border-left: 4px solid var(--gold-deep); font-size: .92rem; color: var(--ink-soft); }
-.start-now p { margin: 0; }
-.start-now-title { font-weight: 700; color: var(--ink); font-size: 1rem; margin-bottom: .3rem !important; }
