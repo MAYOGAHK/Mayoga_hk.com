@@ -1095,3 +1095,21 @@ a.stat-link:hover { border-color: var(--gold); box-shadow: 0 6px 16px rgba(58,53
   .senior-card h2, .senior-card h3 { font-size: 1.7rem; }
 }
 @media (max-width: 520px) { .senior-pill { margin-left: 0; } }
+
+/* RYT 200 price block */
+.price-box { margin: 1.4rem 0 0; padding: 1.3rem 1.4rem; border-radius: 1.1rem; background: var(--white); border: 1.5px solid var(--gold); }
+.price-box p { margin: 0; }
+.price-label { font-size: .9rem; font-weight: 700; color: var(--gold-deep); letter-spacing: .05em; }
+.price-main { font-family: "Noto Serif TC", serif; font-size: 2rem; font-weight: 700; color: var(--ink); line-height: 1.25; margin-top: .2rem !important; }
+.price-save { display: inline-block; vertical-align: middle; font-family: "Noto Sans TC", sans-serif; font-size: .85rem; font-weight: 700; color: #fff; background: #C0533A; border-radius: 999px; padding: .15rem .65rem; margin-left: .35rem; }
+.price-deadline { font-size: .92rem; color: var(--ink-soft); margin-top: .15rem !important; }
+.price-tiers { list-style: none; padding: 0; margin: .8rem 0 0; border-top: 1px dashed var(--cream-line); padding-top: .7rem; font-size: .92rem; color: var(--ink-soft); }
+.price-tiers li { padding: .15rem 0; }
+.price-tiers s { color: var(--gold-dim); }
+.price-note { margin-top: .6rem !important; font-size: .88rem; font-weight: 600; color: #C0533A; }
+.price-pay { margin-top: 1rem; padding-top: .9rem; border-top: 1px solid var(--cream-line); font-size: .92rem; color: var(--ink-soft); }
+.price-pay-title { font-weight: 700; color: var(--ink); }
+.price-pay ul { list-style: none; padding: 0; margin: .4rem 0 0; }
+.price-pay li { padding: .12rem 0; }
+.price-pay li::before { content: "✓ "; color: var(--gold-deep); font-weight: 700; }
+.price-pay-note { margin-top: .35rem !important; font-size: .85rem; }
